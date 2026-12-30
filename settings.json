@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "bixermc.qd.je",
-    "port": 57163,
+    "port": 80,
     "version": "26.1.2",
     "try-creative": false
   },
